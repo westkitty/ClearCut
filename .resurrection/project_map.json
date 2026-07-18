@@ -1,0 +1,72 @@
+{
+  "commands": [
+    {
+      "category": "build",
+      "command": "npm run build",
+      "source": "package.json:scripts.build"
+    },
+    {
+      "category": "run/dev",
+      "command": "npm run dev",
+      "source": "package.json:scripts.dev"
+    },
+    {
+      "category": "run/dev",
+      "command": "npm run preview",
+      "source": "package.json:scripts.preview"
+    },
+    {
+      "category": "run/dev",
+      "command": "./run.sh",
+      "source": "run.sh"
+    },
+    {
+      "category": "run/dev",
+      "command": "npm run dev",
+      "source": "vite.config.*"
+    },
+    {
+      "category": "build",
+      "command": "npm run build",
+      "source": "vite.config.*"
+    }
+  ],
+  "duplicate_candidates": [
+    "FINAL_VALIDATION.md"
+  ],
+  "fragile_files": [
+    "package-lock.json",
+    "package.json",
+    "README.md",
+    "run.sh",
+    "vite.config.ts"
+  ],
+  "git_state": {
+    "available": true,
+    "is_repo": false
+  },
+  "identity": {
+    "name": "clearcut",
+    "path": "/Users/andrew/clearcut"
+  },
+  "project_type": {
+    "confidence": 0.75,
+    "evidence": [
+      "Found package.json",
+      "Found vite.config.ts",
+      "Found index.html"
+    ],
+    "purpose": "Purpose could not be inferred confidently from filesystem signals.",
+    "type": "vite_app"
+  },
+  "recommended_next_actions": [
+    "Back up or review fragile configuration files before any risky changes.",
+    "Validate the project with the hinted run/dev command: npm run dev",
+    "Validate the project with the hinted build command: npm run build",
+    "Read `.resurrection/project_report.md` and make one bounded change at a time.",
+    "Review the generated handoff before changing code."
+  ],
+  "scan_timestamp": "2026-07-18T22:41:34+00:00",
+  "scanner_version": "1.1.0",
+  "secret_risks": []
+}

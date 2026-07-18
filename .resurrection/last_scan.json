@@ -1,0 +1,67 @@
+{
+  "git_state": {
+    "available": true,
+    "is_repo": false
+  },
+  "identity": {
+    "name": "clearcut",
+    "path": "/Users/andrew/clearcut"
+  },
+  "project_type": {
+    "confidence": 0.75,
+    "evidence": [
+      "Found package.json",
+      "Found vite.config.ts",
+      "Found index.html"
+    ],
+    "purpose": "Purpose could not be inferred confidently from filesystem signals.",
+    "type": "vite_app"
+  },
+  "recommended_next_actions": [
+    "Back up or review fragile configuration files before any risky changes.",
+    "Validate the project with the hinted run/dev command: npm run dev",
+    "Validate the project with the hinted build command: npm run build",
+    "Read `.resurrection/project_report.md` and make one bounded change at a time.",
+    "Review the generated handoff before changing code."
+  ],
+  "scan_timestamp": "2026-07-18T22:41:34+00:00",
+  "scanner_version": "1.1.0",
+  "signature": {
+    "git_dirty": {
+      "dirty": null,
+      "staged_count": null,
+      "tracked_modified_count": null,
+      "untracked_count": null
+    },
+    "git_head": null,
+    "project_type": "vite_app",
+    "scanner_version": "1.1.0",
+    "watched_files": {
+      "README.md": {
+        "mtime_ns": 1784411060546675282,
+        "sha256": "675978813cc548fae7aba7ce17cdb41046e14c304c08f2ffb09feb2d23aa8792",
+        "size": 3014
+      },
+      "index.html": {
+        "mtime_ns": 1784409184497880872,
+        "sha256": "b956e046ac57827b1944d6302393a42e4f3fdaa717bcfaf13c1a0fdde3b5afd1",
+        "size": 728
+      },
+      "package.json": {
+        "mtime_ns": 1784409180342700984,
+        "sha256": "50a64ca7391e37dde44c9043388d906757f1e5a566e668d4551c7fd932d2fa70",
+        "size": 486
+      },
+      "run.sh": {
+        "mtime_ns": 1784409232143580724,
+        "sha256": "36bbcde8814e902d65e7831215e710956adf80466ac954a3efbb41caf2713273",
+        "size": 539
+      },
+      "vite.config.ts": {
+        "mtime_ns": 1784409181597897821,
+        "sha256": "0fb04336e8c91ad72881511d307475d8e8c53e084c2ffab156f46af1549c67b9",
+        "size": 281
+      }
+    }
+  }
+}

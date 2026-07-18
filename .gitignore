@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pyinstaller/
+build/
+
+# Node / JS
+node_modules/
+dist/
+
+# Application outputs & temporary files
+outputs/
+workspace/
+*.dmg
+*.app
+*.clearcut
+*.bak
+
+# Environment & IDE
+.env
+.DS_Store
